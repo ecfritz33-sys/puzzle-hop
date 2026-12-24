@@ -53,11 +53,11 @@ body[data-world=flip] .blobs i{background:radial-gradient(circle,rgba(255,220,12
 
 <style>
 #title{justify-content:center;gap:22px;text-align:center;color:#fff}
-.logo{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;max-width:360px}
-.logo span{width:54px;height:60px;border-radius:14px;display:grid;place-items:center;font:700 34px Fredoka;color:#2a2a44;background:linear-gradient(#fff,#f1e9d8);box-shadow:0 6px 0 #c9bb9c,0 12px 20px rgba(0,0,0,.25);animation:hop 2.4s ease-in-out infinite}
+.logo{display:grid;gap:12px;justify-items:center;width:100%;--t:min(54px,calc((100vw - 64px) / 6.6))}
+.logo div{display:flex;gap:calc(var(--t) * .11);flex-wrap:nowrap}
+.logo span{width:var(--t);height:calc(var(--t) * 1.12);border-radius:calc(var(--t) * .26);display:grid;place-items:center;font:700 calc(var(--t) * .63) Fredoka;color:#2a2a44;background:linear-gradient(#fff,#f1e9d8);box-shadow:0 6px 0 #c9bb9c,0 12px 20px rgba(0,0,0,.25);animation:hop 2.4s ease-in-out infinite}
 .logo span.g{background:linear-gradient(#ffe27a,var(--gold));box-shadow:0 6px 0 var(--goldE),0 12px 20px rgba(0,0,0,.25)}
 .logo span.t{background:linear-gradient(#6ae39b,var(--good));color:#fff;box-shadow:0 6px 0 var(--goodE),0 12px 20px rgba(0,0,0,.25)}
-.logo .br{flex-basis:100%;height:0}
 @keyframes hop{0%,70%,100%{transform:translateY(0)}80%{transform:translateY(-12px)}}
 .tag2{font:600 17px Nunito;opacity:.9;margin:-6px 0 0}
 .worlds{display:flex;gap:10px;justify-content:center}
@@ -73,7 +73,7 @@ body[data-world=flip] .blobs i{background:radial-gradient(circle,rgba(255,220,12
 .best{font:600 15px Fredoka;opacity:.9}
 </style>
 <section class="screen" id="title">
-  <div class="logo" aria-label="Puzzle Hop"><span>P</span><span class="g" style="animation-delay:.1s">U</span><span style="animation-delay:.2s">Z</span><span style="animation-delay:.3s">Z</span><span class="t" style="animation-delay:.4s">L</span><span style="animation-delay:.5s">E</span><i class="br"></i><span class="g" style="animation-delay:.7s">H</span><span style="animation-delay:.8s">O</span><span class="t" style="animation-delay:.9s">P</span></div>
+  <div class="logo" role="img" aria-label="Puzzle Hop"><div><span style="animation-delay:0.0s">P</span><span class="g" style="animation-delay:0.1s">U</span><span style="animation-delay:0.2s">Z</span><span style="animation-delay:0.3s">Z</span><span class="t" style="animation-delay:0.4s">L</span><span style="animation-delay:0.5s">E</span></div><div><span class="g" style="animation-delay:0.7s">H</span><span style="animation-delay:0.8s">O</span><span class="t" style="animation-delay:0.9s">P</span></div></div>
   <p class="tag2">Quick brain teasers, one screen at a time</p>
   <div class="worlds">
     <div class="wd"><div class="ic" style="background:linear-gradient(#ffb35c,#ff7a59)"><svg width="26" height="26" viewBox="0 0 24 24" fill="#fff"><rect x="3" y="4" width="7" height="7" rx="2"/><rect x="14" y="4" width="7" height="7" rx="2" opacity=".6"/><rect x="3" y="13" width="7" height="7" rx="2" opacity=".6"/><rect x="14" y="13" width="7" height="7" rx="2"/></svg></div><b>Words</b>Ladder</div>
